@@ -1,0 +1,34 @@
+{
+  "sentiment_examples": [
+    {
+      "text": "The movie was absolutely fantastic! Best film I have seen this year.",
+      "sentiment": "Positive"
+    },
+    {
+      "text": "I hated every minute of that boring presentation. Complete waste of time.",
+      "sentiment": "Negative"
+    },
+    {
+      "text": "The restaurant had great food but terrible service. Mixed feelings overall.",
+      "sentiment": "Mixed"
+    },
+    {
+      "text": "The product is okay. Nothing special but does what it is supposed to do.",
+      "sentiment": "Neutral"
+    },
+    {
+      "text": "Absolutely love this new framework! It has made development so much easier.",
+      "sentiment": "Positive"
+    }
+  ],
+  "extra_examples": [
+    {
+      "text": "The documentation is confusing and the API keeps breaking. Very frustrated.",
+      "sentiment": "Negative"
+    },
+    {
+      "text": "Good performance but the interface needs improvement. Some nice features though.",
+      "sentiment": "Mixed"
+    }
+  ]
+}
